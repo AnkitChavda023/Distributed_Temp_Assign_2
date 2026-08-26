@@ -1,0 +1,122 @@
+==========================================
+SLURM_JOB_ID = 78761
+SLURM_NODELIST = node06
+SLURM_JOB_GPUS = 
+==========================================
+=========================================
+job id    : 78761
+nodes     : 1
+tasks     : 8
+node list : node06
+started   : Sat Aug 22 00:14:03 IST 2026
+=========================================
+
+>> building
+building sequential + generator...
+building MPI version...
+done. binaries are in /home/cs3401.15/Assignment_2/Q2/bin
+
+>> correctness
+Q2 correctness check - Sat Aug 22 00:14:04 IST 2026
+
+== supplied examples and edge cases ==
+  PASS  example1  P=1
+  PASS  example1  P=2
+  PASS  example1  P=4
+  PASS  example1  P=8
+  PASS  example2  P=1
+  PASS  example2  P=2
+  PASS  example2  P=4
+  PASS  example2  P=8
+  PASS  edge_n1  P=1
+  PASS  edge_n1  P=2
+  PASS  edge_n1  P=4
+  PASS  edge_n1  P=8
+  PASS  edge_m1  P=1
+  PASS  edge_m1  P=2
+  PASS  edge_m1  P=4
+  PASS  edge_m1  P=8
+  PASS  edge_p1  P=1
+  PASS  edge_p1  P=2
+  PASS  edge_p1  P=4
+  PASS  edge_p1  P=8
+
+== random cases, MPI vs sequential ==
+  PASS  60x60x60  P=1
+  PASS  60x60x60  P=2
+  PASS  60x60x60  P=4
+  PASS  60x60x60  P=8
+  PASS  100x64x80  P=1
+  PASS  100x64x80  P=2
+  PASS  100x64x80  P=4
+  PASS  100x64x80  P=8
+  PASS  100x63x80  P=1
+  PASS  100x63x80  P=2
+  PASS  100x63x80  P=4
+  PASS  100x63x80  P=8
+  PASS  400x20x30  P=1
+  PASS  400x20x30  P=2
+  PASS  400x20x30  P=4
+  PASS  400x20x30  P=8
+  PASS  20x400x30  P=1
+  PASS  20x400x30  P=2
+  PASS  20x400x30  P=4
+  PASS  20x400x30  P=8
+  PASS  1x50x40  P=1
+  PASS  1x50x40  P=2
+  PASS  1x50x40  P=4
+  PASS  1x50x40  P=8
+  PASS  30x1x40  P=1
+  PASS  30x1x40  P=2
+  PASS  30x1x40  P=4
+  PASS  30x1x40  P=8
+  PASS  50x37x1  P=1
+  PASS  50x37x1  P=2
+  PASS  50x37x1  P=4
+  PASS  50x37x1  P=8
+
+RESULT: all checks passed
+
+written to results/correctness.txt
+
+>> benchmark
+generating Small (500x500x500) ...
+
+--- Small  A=500x500  B=500x500 ---
+  P=1  total   0.0672s   scatter  0.0001  compute  0.0662  reduce  0.0008
+  P=2  total   0.0358s   scatter  0.0005  compute  0.0336  reduce  0.0018
+  P=4  total   0.0220s   scatter  0.0005  compute  0.0172  reduce  0.0044
+  P=8  total   0.0138s   scatter  0.0006  compute  0.0091  reduce  0.0043
+generating Medium (1000x1000x1000) ...
+
+--- Medium  A=1000x1000  B=1000x1000 ---
+  P=1  total   0.5284s   scatter  0.0007  compute  0.5253  reduce  0.0024
+  P=2  total   0.2699s   scatter  0.0016  compute  0.2640  reduce  0.0042
+  P=4  total   0.1455s   scatter  0.0017  compute  0.1346  reduce  0.0109
+  P=8  total   0.0816s   scatter  0.0018  compute  0.0683  reduce  0.0115
+generating Large (2000x2000x2000) ...
+
+--- Large  A=2000x2000  B=2000x2000 ---
+  P=1  total   4.2490s   scatter  0.0040  compute  4.2354  reduce  0.0096
+  P=2  total   2.1292s   scatter  0.0047  compute  2.1123  reduce  0.0144
+  P=4  total   1.0973s   scatter  0.0055  compute  1.0560  reduce  0.0370
+  P=8  total   0.5789s   scatter  0.0061  compute  0.5319  reduce  0.0409
+generating Verylarge (4000x4000x4000) ...
+
+--- Verylarge  A=4000x4000  B=4000x4000 ---
+  P=1  total  34.0989s   scatter  0.0169  compute 34.0441  reduce  0.0380
+  P=2  total  17.1120s   scatter  0.0159  compute 17.0476  reduce  0.0520
+  P=4  total   8.6465s   scatter  0.0195  compute  8.4902  reduce  0.1374
+  P=8  total   4.4398s   scatter  0.0200  compute  4.2643  reduce  0.1555
+
+finished: Sat Aug 22 00:18:42 IST 2026
+
+raw timings : results/benchmark_raw.csv
+transcript  : results/benchmark_log.txt
+tables      : results/report_tables.md
+graph       : skipped (no matplotlib on this machine)
+
+=========================================
+finished  : Sat Aug 22 00:18:42 IST 2026
+results in /home/cs3401.15/Assignment_2/Q2/results/
+=========================================
